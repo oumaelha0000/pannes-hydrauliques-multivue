@@ -1,0 +1,6 @@
+condition,absente,absente,absente,absente,absente,decalee,decalee,decalee,decalee,decalee,normal
+vue,debit,pression,puissance,temperature,vibration,debit,pression,puissance,temperature,vibration,
+modele,,,,,,,,,,,
+RF segments,0.7456,0.6734,0.8969,0.8559,0.9093,0.7203,0.6903,0.8641,0.8776,0.9033,0.9052
+partage,0.6541,0.632,0.7744,0.9059,0.9263,0.314,0.4498,0.8298,0.7396,0.9134,0.9708
+partage+masquage,0.8828,0.9328,0.9324,0.9339,0.9308,0.3297,0.4484,0.8612,0.8603,0.9096,0.9386

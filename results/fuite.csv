@@ -1,0 +1,5 @@
+modele,decoupage,refroidisseur,valve,pompe,accumulateur,moyenne
+RF segments,aleatoire,0.9976,0.9995,0.9971,0.9967,0.9977
+RF segments,groupe,0.9337,0.7831,0.9993,0.9048,0.9052
+partage+masquage,aleatoire,0.9989,1.0,0.9987,0.9954,0.9983
+partage+masquage,groupe,0.9641,0.9995,0.9749,0.8159,0.9386

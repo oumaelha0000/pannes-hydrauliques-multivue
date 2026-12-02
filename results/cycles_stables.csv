@@ -1,0 +1,12 @@
+modele,refroidisseur_stable,valve_stable,pompe_stable,accumulateur_stable
+RF segments,1.0,0.7677,0.9993,0.9608
+attention,0.9993,1.0,0.8767,0.9124
+concat,0.9975,1.0,0.9537,0.9741
+partage,0.9978,1.0,0.9948,0.9442
+partage+masquage,0.9991,0.9995,0.9765,0.8595
+plat,0.9974,1.0,0.9781,0.9094
+seule:debit,0.9944,0.9914,0.9192,0.8462
+seule:pression,0.993,1.0,0.8305,0.9122
+seule:puissance,0.9989,0.9936,0.6347,0.8377
+seule:temperature,1.0,0.0869,0.4528,0.4385
+seule:vibration,0.9963,0.1497,0.4491,0.4196

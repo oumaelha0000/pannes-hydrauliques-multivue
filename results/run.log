@@ -1,0 +1,130 @@
+groupe RF segments pli 0 14 s
+groupe RF segments pli 1 29 s
+groupe RF segments pli 2 43 s
+groupe RF segments pli 3 57 s
+groupe RF segments pli 4 71 s
+groupe RF segments pli 5 86 s
+groupe RF segments pli 6 99 s
+groupe RF segments pli 7 113 s
+groupe RF segments pli 8 128 s
+groupe RF segments pli 9 142 s
+groupe plat pli 0 182 s
+groupe plat pli 1 220 s
+groupe plat pli 2 274 s
+groupe plat pli 3 346 s
+groupe plat pli 4 399 s
+groupe plat pli 5 472 s
+groupe plat pli 6 552 s
+groupe plat pli 7 626 s
+groupe plat pli 8 705 s
+groupe plat pli 9 775 s
+groupe concat pli 0 914 s
+groupe concat pli 1 1037 s
+groupe concat pli 2 1157 s
+groupe concat pli 3 1263 s
+groupe concat pli 4 1381 s
+groupe concat pli 5 1514 s
+groupe concat pli 6 1617 s
+groupe concat pli 7 1720 s
+groupe concat pli 8 1846 s
+groupe concat pli 9 1959 s
+groupe partage pli 0 2024 s
+groupe partage pli 1 2086 s
+groupe partage pli 2 2140 s
+groupe partage pli 3 2206 s
+groupe partage pli 4 2275 s
+groupe partage pli 5 2351 s
+groupe partage pli 6 2414 s
+groupe partage pli 7 2472 s
+groupe partage pli 8 2535 s
+groupe partage pli 9 2593 s
+groupe attention pli 0 2705 s
+groupe attention pli 1 2834 s
+groupe attention pli 2 2949 s
+groupe attention pli 3 3060 s
+groupe attention pli 4 3168 s
+groupe attention pli 5 3290 s
+groupe attention pli 6 3415 s
+groupe attention pli 7 3505 s
+groupe attention pli 8 3620 s
+groupe attention pli 9 3738 s
+groupe partage+masquage pli 0 3838 s
+groupe partage+masquage pli 1 3930 s
+groupe partage+masquage pli 2 4013 s
+groupe partage+masquage pli 3 4127 s
+groupe partage+masquage pli 4 4224 s
+groupe partage+masquage pli 5 4315 s
+groupe partage+masquage pli 6 4422 s
+groupe partage+masquage pli 7 4516 s
+groupe partage+masquage pli 8 4631 s
+groupe partage+masquage pli 9 4704 s
+groupe seule:pression pli 0 4738 s
+groupe seule:pression pli 1 4773 s
+groupe seule:pression pli 2 4805 s
+groupe seule:pression pli 3 4841 s
+groupe seule:pression pli 4 4879 s
+groupe seule:pression pli 5 4920 s
+groupe seule:pression pli 6 4961 s
+groupe seule:pression pli 7 4992 s
+groupe seule:pression pli 8 5029 s
+groupe seule:pression pli 9 5066 s
+groupe seule:puissance pli 0 5100 s
+groupe seule:puissance pli 1 5133 s
+groupe seule:puissance pli 2 5166 s
+groupe seule:puissance pli 3 5197 s
+groupe seule:puissance pli 4 5229 s
+groupe seule:puissance pli 5 5261 s
+groupe seule:puissance pli 6 5287 s
+groupe seule:puissance pli 7 5310 s
+groupe seule:puissance pli 8 5347 s
+groupe seule:puissance pli 9 5381 s
+groupe seule:debit pli 0 5418 s
+groupe seule:debit pli 1 5457 s
+groupe seule:debit pli 2 5497 s
+groupe seule:debit pli 3 5537 s
+groupe seule:debit pli 4 5572 s
+groupe seule:debit pli 5 5601 s
+groupe seule:debit pli 6 5630 s
+groupe seule:debit pli 7 5658 s
+groupe seule:debit pli 8 5692 s
+groupe seule:debit pli 9 5722 s
+groupe seule:temperature pli 0 5735 s
+groupe seule:temperature pli 1 5747 s
+groupe seule:temperature pli 2 5759 s
+groupe seule:temperature pli 3 5770 s
+groupe seule:temperature pli 4 5780 s
+groupe seule:temperature pli 5 5792 s
+groupe seule:temperature pli 6 5805 s
+groupe seule:temperature pli 7 5815 s
+groupe seule:temperature pli 8 5828 s
+groupe seule:temperature pli 9 5838 s
+groupe seule:vibration pli 0 5849 s
+groupe seule:vibration pli 1 5861 s
+groupe seule:vibration pli 2 5872 s
+groupe seule:vibration pli 3 5883 s
+groupe seule:vibration pli 4 5893 s
+groupe seule:vibration pli 5 5905 s
+groupe seule:vibration pli 6 5917 s
+groupe seule:vibration pli 7 5929 s
+groupe seule:vibration pli 8 5941 s
+groupe seule:vibration pli 9 5955 s
+aleatoire RF segments pli 0 5966 s
+aleatoire RF segments pli 1 5982 s
+aleatoire RF segments pli 2 5993 s
+aleatoire RF segments pli 3 6005 s
+aleatoire RF segments pli 4 6016 s
+aleatoire RF segments pli 5 6027 s
+aleatoire RF segments pli 6 6038 s
+aleatoire RF segments pli 7 6049 s
+aleatoire RF segments pli 8 6060 s
+aleatoire RF segments pli 9 6072 s
+aleatoire partage+masquage pli 0 6161 s
+aleatoire partage+masquage pli 1 6270 s
+aleatoire partage+masquage pli 2 6365 s
+aleatoire partage+masquage pli 3 6451 s
+aleatoire partage+masquage pli 4 6529 s
+aleatoire partage+masquage pli 5 6616 s
+aleatoire partage+masquage pli 6 6677 s
+aleatoire partage+masquage pli 7 6721 s
+aleatoire partage+masquage pli 8 6758 s
+aleatoire partage+masquage pli 9 6801 s
